@@ -9,8 +9,6 @@
 </td>
 <td valign="middle">
 
-### This is what I focus on:
-
 # Symbolic Reasoning
 
 # Recursive Self Improvement
