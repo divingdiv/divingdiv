@@ -92,8 +92,8 @@ ${body}
 // fibonacci — golden-angle spiral (the original default pattern)
 function fibonacci() {
   const rand = mulberry32(1);
-  const W = 900, H = 450;
-  const maxRadius = H * 0.42;
+  const W = 420, H = 420;
+  const maxRadius = Math.min(W, H) * 0.42;
   const golden = Math.PI * (3 - Math.sqrt(5));
   const N = 600;
 
