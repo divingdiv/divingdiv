@@ -11,13 +11,13 @@
 
 # Symbolic Reasoning
 
-# Recursive Self Improvement
-
 # World Models
 
 # Latent Space
 
 # Program Synthesis
+
+# Recursive Self Improvement
 
 </td>
 </tr>
