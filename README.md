@@ -9,27 +9,17 @@
 </td>
 <td valign="middle">
 
-# Hi, I'm Divyansh — @divingdiv
-
 ### This is what I focus on:
 
 # Symbolic Reasoning
 
-# Recursive Self-Improvement
+# Recursive Self Improvement
 
 # World Models
 
 # Latent Space
 
 # Program Synthesis
-
-<sub>
-The illustrations are generative particle systems, originally written as
-HTML canvas animations and ported to pure animated SVG — SMIL orbits +
-CSS twinkle, zero JavaScript — so they run live inside this README.
-Source and generator live in <a href="generator/">generator/</a>;
-regenerate with <code>node generator/generate.js</code>.
-</sub>
 
 </td>
 </tr>
