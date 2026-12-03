@@ -1,5 +1,5 @@
 I currently work at Symbolic Mind.
-I’m building a symbolic architecture for CPUs at **Symbolic Mind**. It draws inspiration from neuroscience and explores a path beyond transformers.
+I’m building a symbolic architecture for CPUs at **Symbolic Mind**. It draws inspiration from neuroscience and explores a path beyond transformers.  
 My current focus is **concept modelling**, **hierarchical latent variables**, **deep temporal autoregression**, **energy based approaches**, **reinforcement learning** and **active inference**.
 
 ## Research questions
