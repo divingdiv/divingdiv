@@ -1,24 +1,15 @@
-<img src="assets/wave.svg" width="100%" alt="A long strip of grid particles rippling like a water surface" />
+# Divyansh Goyal
 
-<table>
-<tr>
-<td width="40%" valign="top">
-<img src="assets/fibonacci.svg" width="100%" alt="A slowly rotating golden-angle spiral of twinkling particles joined by faint constellation lines" />
-<img src="assets/donut.svg" width="100%" alt="Three concentric particle rings rotating in alternating directions" />
-<img src="assets/asteroids.svg" width="100%" alt="Seven particle clusters orbiting a common center at independent speeds" />
-</td>
-<td valign="middle">
+I build scientific software in Julia. My work ranges from segmenting medical scans into 3D regions to making simulated particle collisions easier to study from Julia.
 
-# Symbolic Reasoning
+## Selected work
 
-# World Models
+**Medical imaging.** I wrote a Julia algorithm that groups voxels into regions called supervoxels. The results can be inspected in MedEye3d.jl. [SupervoxelSegmentation](https://github.com/divingdiv/SupervoxelSegmentation)
 
-# Latent Space
+**Machine learning.** I ported a medical imaging study to Flux.jl so I could compare capsule networks with convolutional baselines. The experiments let me vary how much training data each class gets and inspect which classes a model struggles to recognize. [MedCapsNet](https://github.com/divingdiv/MedCapsNet)
 
-# Program Synthesis
+**Particle physics.** I contribute to the Julia bindings for HepMC3, a C++ library for working with simulated particle collision records. My contributions include exposing run information in Julia and fixing how the bindings load during automated testing. [HepMC3.jl](https://github.com/JuliaHEP/HepMC3.jl)
 
-# Recursive Self Improvement
+## Research interests
 
-</td>
-</tr>
-</table>
+I’m interested in what a world model keeps in its latent space. Which details does it need to predict what happens next? That question draws me to symbolic reasoning and program synthesis, where a rule or a program gives me something I can inspect and test. I’m also curious about recursive self improvement and how to tell whether a system’s revisions actually improve its reasoning.
