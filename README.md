@@ -1,4 +1,10 @@
-# Scientific computing in Julia
+# Current work at Symbolic Mind
+
+I’m building a symbolic architecture for CPUs at **Symbolic Mind**. It draws inspiration from neuroscience and explores a path beyond transformers.
+
+My current focus is **concept modelling**, **hierarchical latent variables**, and **deep temporal autoregression**.
+
+## Scientific computing in Julia
 
 I build scientific software in Julia. My work ranges from segmenting medical scans into 3D regions to making simulated particle collisions easier to study from Julia.
 
