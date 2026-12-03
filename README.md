@@ -1,4 +1,4 @@
-# Divyansh Goyal
+# Scientific computing in Julia
 
 I build scientific software in Julia. My work ranges from segmenting medical scans into 3D regions to making simulated particle collisions easier to study from Julia.
 
@@ -10,6 +10,15 @@ I build scientific software in Julia. My work ranges from segmenting medical sca
 
 **Particle physics.** I contribute to the Julia bindings for HepMC3, a C++ library for working with simulated particle collision records. My contributions include exposing run information in Julia and fixing how the bindings load during automated testing. [HepMC3.jl](https://github.com/JuliaHEP/HepMC3.jl)
 
-## Research interests
+## Research questions
 
-I’m interested in what a world model keeps in its latent space. Which details does it need to predict what happens next? That question draws me to symbolic reasoning and program synthesis, where a rule or a program gives me something I can inspect and test. I’m also curious about recursive self improvement and how to tell whether a system’s revisions actually improve its reasoning.
+Cognitive science and neuroscience shape how I think about learning and reasoning. Six questions guide my interests.
+
+1. How can an agent learn from experience and keep adapting as its environment changes and new information arrives?
+2. In a stochastic environment with sparse rewards, how can an agent tell which earlier actions contributed to a reward?
+3. How does higher level planning emerge?
+4. What structures does an agent need to reason about what would have happened if it had acted differently?
+5. How can an agent efficiently learn a world model with hierarchical latent variables?
+6. What can the structure and dynamics of the neocortex, from local circuits to interactions across regions, teach us about learning from limited data and planning flexibly?
+
+To gauge progress on these questions, I’m interested in challenge tasks where humans still substantially outperform leading AI systems.
